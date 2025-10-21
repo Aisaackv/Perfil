@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarjeta de Perfil Profesional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-100 flex items-center justify-center min-h-screen p-4 transition-colors duration-700">
+  <div id="app" class="w-full max-w-sm bg-white p-6 rounded-2xl shadow-lg">
+    <h1 class="text-xl font-bold mb-4 text-center">Crear Perfil</h1>
+    <form id="profileForm" class="space-y-3">
+      <input type="text" id="name" placeholder="Nombre completo" class="w-full p-2 border rounded-md" required>
+      <input type="text" id="role" placeholder="Profesión o cargo" class="w-full p-2 border rounded-md" required>
+      <input type="number" id="birthYear" placeholder="Año de nacimiento" class="w-full p-2 border rounded-md" required>
+      <input type="url" id="imageUrl" placeholder="URL de foto (opcional)" class="w-full p-2 border rounded-md">
+      <button type="submit" class="w-full bg-blue-500 text-white py-2 rounded-md hover:bg-blue-600 transition">Crear Perfil</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
